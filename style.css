@@ -1,0 +1,86 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 80px 0;
+}
+
+.hero-section h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.hero-section h1 span {
+    color: #2fa46a;
+}
+
+.hero-section p {
+    color: #777;
+    max-width: 480px;
+}
+
+.hero-img {
+    max-width: 85%;
+}
+
+/* Clients */
+.clients-section {
+    padding: 60px 0;
+}
+
+.client-icon {
+    font-size: 32px;
+    color: #777;
+}
+
+/* Community */
+.community-section {
+    padding: 80px 0;
+}
+
+.community-box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.community-box .icon {
+    font-size: 32px;
+    color: #2fa46a;
+    margin-bottom: 15px;
+}
+
+.community-box h5 {
+    font-weight: 600;
+}
+
+.community-box p {
+    font-size: 14px;
+    color: #777;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.testimonial-img {
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.blog-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.blog-card img {
+  height: 230px;
+  object-fit: cover;
+}
+
+.blog-card .card-body {
+  background: #fff;
+}
